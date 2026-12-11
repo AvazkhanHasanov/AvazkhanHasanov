@@ -17,7 +17,6 @@ I build and ship mobile products — from new ideas to rebuilding inherited code
 Payments, maps, deep links, offline workflows, localisation, and Google Play / App Store releases.
 
 ### Connect
-[Portfolio](https://avazkhan-mobile.avazkhanhasanov0.chatgpt.site) ·
 [LinkedIn](https://www.linkedin.com/in/avazkhan-xasanov) ·
 [Telegram](https://t.me/AvazkhanXasanov) ·
 [Email](mailto:avazkhanhasanov0@gmail.com)
